@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" 
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="washInvoice" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20"
+              uuid="225251e4-8236-4ac4-85c6-d5aeff9d0c0a">
+
+    <property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+
+    <!-- ✅ parameters must be here -->
+    <parameter name="CustomerName" class="java.lang.String"/>
+    <parameter name="PhoneNo" class="java.lang.String"/>
+    <parameter name="VehicleNo" class="java.lang.String"/>
+    <parameter name="Date" class="java.lang.String"/>
+    <parameter name="WashType" class="java.lang.String"/>
+    <parameter name="Price" class="java.lang.String"/>
+
+    <!-- queryString can stay here (empty is fine) -->
+    <queryString>
+        <![CDATA[]]>
+    </queryString>
+
+    <background>
+        <band splitType="Stretch"/>
+    </background>
+
+    <title>
+        <band height="50" splitType="Stretch">
+            <staticText>
+                <reportElement mode="Opaque" x="-20" y="0" width="595" height="50" forecolor="#05050A" backcolor="#865BFC" uuid="24e82dfc-4cde-4080-9bbb-43748e744466"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font size="22" isBold="true"/>
+                </textElement>
+                <text><![CDATA[WASH INVOICE]]></text>
+            </staticText>
+        </band>
+    </title>
+    <detail>
+        <band height="273" splitType="Stretch">
+            <line>
+                <reportElement x="0" y="209" width="280" height="1" uuid="424c3e35-3293-4bd7-8390-9091eb6ee241"/>
+            </line>
+            <line>
+                <reportElement x="0" y="209" width="280" height="1" uuid="a885d5b1-448f-41ea-bc25-118c4e4e9d13"/>
+            </line>
+            <textField>
+                <reportElement x="0" y="30" width="300" height="30" uuid="f7c2e92a-f761-4797-b387-80d213e76905"/>
+                <textFieldExpression><![CDATA[$P{CustomerName}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="30" width="100" height="30" uuid="327855f8-8bc9-4264-bd10-37638594f20b"/>
+                <text><![CDATA[customerName]]></text>
+            </staticText>-->
+            <textField>
+                <reportElement x="0" y="60" width="300" height="30" uuid="09763aa3-afb4-4276-ad37-3578557258dc"/>
+                <textFieldExpression><![CDATA[$P{PhoneNo}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="60" width="100" height="30" uuid="01a0eff7-1df7-43b5-b697-a1a6c11bdf78"/>
+                <text><![CDATA[phoneNo]]></text>
+            </staticText>-->
+            <textField>
+                <reportElement x="0" y="90" width="300" height="30" uuid="5a503a3f-ed8f-41d3-bbea-c92a6119c41b"/>
+                <textFieldExpression><![CDATA[$P{VehicleNo}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="90" width="100" height="30" uuid="61629418-7446-41cb-908d-5bbc2b80054b"/>
+                <text><![CDATA[vehicleNo]]></text>
+            </staticText>-->
+            <textField>
+                <reportElement x="0" y="120" width="300" height="30" uuid="561bbd3d-8d22-450b-b8aa-e6e5bc90e4f1"/>
+                <textFieldExpression><![CDATA[$P{Date}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="120" width="100" height="30" uuid="5b8ef2e6-cd7e-428e-a26a-186b6febee1b"/>
+                <text><![CDATA[date]]></text>
+            </staticText>-->
+            <textField>
+                <reportElement x="0" y="150" width="300" height="30" uuid="6464f328-91f9-4f93-80f8-837bd210deb4"/>
+                <textFieldExpression><![CDATA[$P{WashType}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="150" width="100" height="30" uuid="19394453-bd4c-4a48-afe9-adc71d3efe09"/>
+                <text><![CDATA[washType]]></text>
+            </staticText>-->
+            <textField>
+                <reportElement x="0" y="180" width="300" height="30" uuid="ef938eb5-018e-40ce-bc5f-ca96c18926f8"/>
+                <textFieldExpression><![CDATA[$P{Price}]]></textFieldExpression>
+            </textField>
+<!--            <staticText>
+                <reportElement x="0" y="180" width="100" height="30" uuid="484535df-c6b8-4e97-9828-2a5df33a7eed"/>
+                <text><![CDATA[price]]></text>
+            </staticText>-->
+        </band>
+    </detail>
+    <pageFooter>
+        <band height="56" splitType="Stretch">
+            <staticText>
+                <reportElement mode="Opaque" x="-20" y="5" width="595" height="51" forecolor="#FFFFFF" backcolor="#FC3835" uuid="2de762b8-f29e-426e-b7cc-7c41dc4dc3e5"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font size="19" isBold="true"/>
+                </textElement>
+                <text><![CDATA[THANK YOU!]]></text>
+            </staticText>
+        </band>
+    </pageFooter>
+</jasperReport>
